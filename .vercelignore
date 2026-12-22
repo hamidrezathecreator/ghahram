@@ -1,0 +1,7 @@
+.env*
+ghahram.env
+ghahram-spec*.md
+.npm-cache/
+node_modules/
+.next/
+*.tsbuildinfo

@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.vercel/
+.npm-cache/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+ghahram.env
+ghahram-spec*.md
